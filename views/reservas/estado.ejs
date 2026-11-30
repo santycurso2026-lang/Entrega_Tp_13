@@ -1,0 +1,19 @@
+<section class="formulario">
+<h1>Cambiar estado</h1>
+<p>Se modifica solo el estado. Los demás datos se conservan.</p>
+<% if (error) { %>
+<p role="alert"><%= error %></p>
+<% } %>
+<form action="/reservas/<%= id %>/estado" method="post">
+<label for="estado">Cambiar estado</label>
+
+<select name="estado" id="estado">
+  <option value="">Elegí una opción</option>
+  <option value="pendiente" <%= valores && valores.estado === "pendiente" ? "selected" : "" %>>pendiente</option>
+  <option value="confirmada" <%= valores && valores.estado === "confirmada" ? "selected" : "" %>>confirmada</option>
+</select>
+
+<button type="submit">Guardar estado</button>
+<a href="/reservas/<%= id %>">Cancelar</a>
+</form>
+</section>

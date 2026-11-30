@@ -1,0 +1,11 @@
+# Copiar a .env solo para una ejecución local.
+PORT=3000
+NODE_ENV=development
+MONGODB_USERNAME="xxxxxxxxxxxxx"
+MONGODB_PASSWORD="xxxxxxxxxxx"
+MONGODB_URI=mongodb+srv://saxxxxxxxxxx_db_user:xxxxxxxxxxxxxx@cluster0.m1noo6ixxx.mongodb.net/mercado-reservas-u13xxx?retryWrites=true&w=majority
+
+
+
+
+
